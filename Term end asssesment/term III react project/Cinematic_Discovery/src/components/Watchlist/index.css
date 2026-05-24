@@ -1,0 +1,125 @@
+.watchlist-page {
+  width: 100%;
+
+  min-height: 100vh;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.watchlist-header {
+  margin-bottom: 40px;
+}
+
+.watchlist-header h1 {
+  font-size: 3rem;
+
+  margin-bottom: 10px;
+}
+
+.watchlist-header p {
+  color: rgba(255, 255, 255, 0.7);
+
+  font-size: 1.05rem;
+}
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.watchlist-grid {
+  display: grid;
+
+  grid-template-columns: repeat(
+    auto-fill,
+    minmax(220px, 1fr)
+  );
+
+  gap: 28px;
+}
+
+/* =========================================================
+   EMPTY VIEW
+========================================================= */
+
+.empty-watchlist {
+  min-height: 75vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 40px;
+}
+
+.empty-watchlist-icon-wrapper {
+  width: 110px;
+  height: 110px;
+
+  margin-bottom: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.06);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.empty-watchlist-icon {
+  font-size: 3rem;
+
+  color: #ffffff;
+}
+
+.empty-watchlist h2 {
+  font-size: 2.2rem;
+
+  margin-bottom: 14px;
+}
+
+.empty-watchlist p {
+  max-width: 520px;
+
+  margin-bottom: 30px;
+
+  line-height: 1.8;
+
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.empty-watchlist button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media screen and (max-width: 768px) {
+  .watchlist-header h1 {
+    font-size: 2.2rem;
+  }
+
+  .watchlist-grid {
+    grid-template-columns: repeat(
+      2,
+      minmax(0, 1fr)
+    );
+
+    gap: 18px;
+  }
+
+  .empty-watchlist h2 {
+    font-size: 1.8rem;
+  }
+}

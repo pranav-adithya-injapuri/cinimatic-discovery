@@ -1,0 +1,9 @@
+{
+  "name": "web-dev-projects-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix \"Term end asssesment/term III react project/Cinematic_Discovery\" run dev",
+    "build": "npm --prefix \"Term end asssesment/term III react project/Cinematic_Discovery\" run build"
+  }
+}

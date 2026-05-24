@@ -1,0 +1,56 @@
+.home-page {
+  width: 100%;
+}
+
+/* =========================================================
+   SECTIONS
+========================================================= */
+
+.home-sections-container {
+  margin-top: 50px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+}
+
+/* =========================================================
+   FAILURE VIEW
+========================================================= */
+
+.failure-view {
+  min-height: 60vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 20px;
+
+  padding: 50px;
+
+  text-align: center;
+}
+
+.failure-title {
+  font-size: 2rem;
+}
+
+.failure-description {
+  max-width: 500px;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media screen and (max-width: 768px) {
+  .home-sections-container {
+    gap: 50px;
+  }
+
+  .failure-title {
+    font-size: 1.7rem;
+  }
+}

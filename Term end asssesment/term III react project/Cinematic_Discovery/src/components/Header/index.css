@@ -1,0 +1,261 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+
+  z-index: 1000;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.header-content {
+  width: 100%;
+  max-width: 1440px;
+
+  margin: 0 auto;
+
+  padding: 18px 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  background: transparent;
+  border: none;
+
+  cursor: pointer;
+}
+
+.logo-icon-wrapper {
+  width: 52px;
+  height: 52px;
+
+  border-radius: 18px;
+
+  background: var(--primary-gradient);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.25),
+    0 0 30px rgba(37, 99, 235, 0.18);
+}
+
+.logo-icon {
+  font-size: 1.45rem;
+  color: #ffffff;
+}
+
+.logo-text-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+
+  letter-spacing: 0.3px;
+
+  color: #ffffff;
+}
+
+.logo-subtitle {
+  font-size: 0.82rem;
+
+  color: var(--text-muted);
+
+  letter-spacing: 1.2px;
+
+  text-transform: uppercase;
+}
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.nav-link {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 12px 18px;
+
+  border-radius: 999px;
+
+  color: var(--text-secondary);
+
+  font-size: 0.95rem;
+  font-weight: 500;
+
+  transition: background var(--transition-fast), color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.06);
+
+  color: #ffffff;
+
+  transform: translateY(-1px);
+}
+
+.nav-icon {
+  font-size: 1rem;
+}
+
+/* =========================================================
+   ACTIVE STATE
+========================================================= */
+
+.active-link {
+  background: rgba(139, 92, 246, 0.14);
+
+  color: #ffffff;
+
+  box-shadow: inset 0 0 0 1px rgba(139, 92, 246, 0.24),
+    0 0 20px rgba(139, 92, 246, 0.18);
+}
+
+.active-link::after {
+  content: '';
+
+  position: absolute;
+
+  bottom: -6px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: 24px;
+  height: 4px;
+
+  border-radius: 999px;
+
+  background: var(--primary-gradient);
+
+  box-shadow: 0 0 18px rgba(139, 92, 246, 0.6);
+}
+
+/* =========================================================
+   WATCHLIST BADGE
+========================================================= */
+
+.watchlist-link-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.watchlist-badge {
+  min-width: 22px;
+  height: 22px;
+
+  padding: 0 6px;
+
+  border-radius: 999px;
+
+  background: var(--primary-gradient);
+
+  color: #ffffff;
+
+  font-size: 0.75rem;
+  font-weight: 700;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 0 16px rgba(139, 92, 246, 0.4);
+}
+
+/* =========================================================
+   LOGOUT BUTTON
+========================================================= */
+
+.nav-logout-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background var(--transition-fast), color var(--transition-fast),
+    transform var(--transition-fast);
+  outline: none;
+}
+
+.nav-logout-btn:hover {
+  background: rgba(239, 68, 68, 0.08);
+  color: #ef4444;
+  transform: translateY(-1px);
+}
+
+.nav-logout-btn:active {
+  transform: translateY(0);
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media screen and (max-width: 768px) {
+  .header-content {
+    padding: 16px;
+  }
+
+  .logo-subtitle {
+    display: none;
+  }
+
+  .nav-link span,
+  .nav-logout-btn span {
+    display: none;
+  }
+
+  .nav-link,
+  .nav-logout-btn {
+    padding: 12px;
+  }
+
+  .watchlist-link-wrapper {
+    gap: 6px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .logo-title {
+    font-size: 1rem;
+  }
+
+  .logo-icon-wrapper {
+    width: 46px;
+    height: 46px;
+  }
+}

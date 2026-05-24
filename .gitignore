@@ -1,0 +1,26 @@
+.vercel
+
+# Local environment files (prevent secrets from leaking)
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+dist-ssr/
+build/
+out/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

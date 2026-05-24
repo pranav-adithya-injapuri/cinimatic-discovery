@@ -1,0 +1,86 @@
+.watchlist-items-section {
+  width: 100%;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.watchlist-items-header {
+  margin-bottom: 42px;
+}
+
+.watchlist-items-title {
+  font-size: 3rem;
+
+  margin-bottom: 10px;
+
+  color: #ffffff;
+}
+
+.watchlist-items-subtitle {
+  color: rgba(255, 255, 255, 0.7);
+
+  font-size: 1.02rem;
+}
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.watchlist-items-grid {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 28px;
+}
+
+/* =========================================================
+   ITEM
+========================================================= */
+
+.watchlist-grid-item {
+  flex: 1 1 220px;
+
+  max-width: 260px;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media screen and (max-width: 992px) {
+  .watchlist-items-grid {
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .watchlist-items-title {
+    font-size: 2.2rem;
+  }
+
+  .watchlist-items-grid {
+    gap: 20px;
+  }
+
+  .watchlist-grid-item {
+    flex: 1 1 180px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .watchlist-items-header {
+    text-align: center;
+  }
+
+  .watchlist-items-title {
+    font-size: 1.9rem;
+  }
+
+  .watchlist-grid-item {
+    flex: 1 1 calc(50% - 12px);
+
+    max-width: none;
+  }
+}

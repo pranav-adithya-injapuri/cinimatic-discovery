@@ -1,0 +1,83 @@
+.movie-section {
+  width: 100%;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.movie-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 24px;
+}
+
+.movie-section-title {
+  font-size: 2rem;
+
+  color: #ffffff;
+}
+
+/* =========================================================
+   HORIZONTAL SCROLL
+========================================================= */
+
+.movie-row-container {
+  display: flex;
+  align-items: stretch;
+  gap: 22px;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  /* Padding and negative margin to accommodate card hover lift and shadows */
+  padding-top: 16px;
+  padding-bottom: 28px;
+  margin-top: -16px;
+
+  scroll-behavior: smooth;
+
+  scrollbar-width: none;
+}
+
+.movie-row-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* =========================================================
+   MOVIE CARD WRAPPER
+========================================================= */
+
+.movie-row-item {
+  flex-shrink: 0;
+
+  width: 250px;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media screen and (max-width: 992px) {
+  .movie-row-item {
+    width: 220px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .movie-section-title {
+    font-size: 1.7rem;
+  }
+
+  .movie-row-item {
+    width: 190px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .movie-row-item {
+    width: 165px;
+  }
+}

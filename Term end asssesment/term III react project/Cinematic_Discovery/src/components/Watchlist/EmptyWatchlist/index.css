@@ -1,0 +1,156 @@
+.empty-watchlist-page {
+  width: 100%;
+  min-height: 72vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 40px 20px;
+}
+
+/* =========================================================
+   ILLUSTRATION
+========================================================= */
+
+.empty-watchlist-illustration {
+  width: 140px;
+  height: 140px;
+
+  margin-bottom: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(139, 92, 246, 0.16),
+      rgba(37, 99, 235, 0.14)
+    );
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 0 40px rgba(139, 92, 246, 0.18),
+    inset 0 0 30px rgba(255, 255, 255, 0.03);
+
+  backdrop-filter: blur(12px);
+}
+
+.empty-watchlist-film-icon {
+  font-size: 4rem;
+
+  background: var(--primary-gradient);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  background-clip: text;
+}
+
+/* =========================================================
+   TEXT
+========================================================= */
+
+.empty-watchlist-title {
+  max-width: 700px;
+
+  font-size: 3rem;
+  line-height: 1.15;
+
+  margin-bottom: 18px;
+
+  color: #ffffff;
+}
+
+.empty-watchlist-description {
+  max-width: 620px;
+
+  color: rgba(255, 255, 255, 0.72);
+
+  line-height: 1.9;
+
+  font-size: 1.05rem;
+
+  margin-bottom: 36px;
+}
+
+/* =========================================================
+   BUTTON
+========================================================= */
+
+.empty-watchlist-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 16px 28px;
+
+  border-radius: 50px;
+
+  background: var(--primary-gradient);
+
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-weight: 600;
+
+  box-shadow:
+    0 12px 30px rgba(139, 92, 246, 0.24),
+    0 0 40px rgba(37, 99, 235, 0.14);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.empty-watchlist-btn:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 16px 40px rgba(139, 92, 246, 0.34),
+    0 0 50px rgba(37, 99, 235, 0.18);
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media screen and (max-width: 768px) {
+  .empty-watchlist-title {
+    font-size: 2.2rem;
+  }
+
+  .empty-watchlist-description {
+    font-size: 0.96rem;
+  }
+
+  .empty-watchlist-illustration {
+    width: 120px;
+    height: 120px;
+  }
+
+  .empty-watchlist-film-icon {
+    font-size: 3.2rem;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .empty-watchlist-title {
+    font-size: 1.8rem;
+  }
+
+  .empty-watchlist-btn {
+    width: 100%;
+
+    justify-content: center;
+  }
+}
